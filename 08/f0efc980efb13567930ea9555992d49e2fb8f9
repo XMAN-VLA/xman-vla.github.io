@@ -31,13 +31,13 @@ styles.css
       },
       "human_author": "zhangguodong <zhangguodong@agibot.com>",
       "custom_attributes": {
-        "tlab.token_usage.output_tokens": "35781",
-        "tlab.session_started_at": "2026-12-25T11:40:17Z",
         "tlab.agent_runtime": "{\"schema_version\":1,\"revision\":14,\"state\":\"partial\",\"reason\":\"missing_runtime\",\"runtime\":[{\"source_key\":\"229556cf5160a19585066f1602bd7775aab55a602eee8e1a4b2ab6accfae374e\",\"start_ms\":1798198817645,\"end_ms\":1798199162725,\"method\":\"native_interval\"},{\"source_key\":\"fa1a6c9160d2e54b65a4cfea8647099ef4118cd64ffabe3dba408ad64838e356\",\"start_ms\":1798199236211,\"end_ms\":1798199272948,\"method\":\"native_interval\"},{\"source_key\":\"948d7dc906bfc765d3f4c1d68322675586d225bfd6b70a9cdcd17ae74316da28\",\"start_ms\":1798199368732,\"end_ms\":1798199455969,\"method\":\"native_interval\"},{\"source_key\":\"d1dc0077d95ca23736a7fa945f2b6ea6448932b573ef4053f8c85de461d7af39\",\"start_ms\":1798199648438,\"end_ms\":1798199908453,\"method\":\"native_interval\"},{\"source_key\":\"c06568a4cd3a684f9c41073439f871843396f6c52c0341823a7f5312d67353c5\",\"start_ms\":1798199929446,\"end_ms\":1798200337433,\"method\":\"native_interval\"},{\"source_key\":\"21163a28d8f97cb5b99519e10c6fbee4f3d22de33ac75a3d28003be2c7af8690\",\"start_ms\":1798200400785,\"end_ms\":1798200545188,\"method\":\"native_interval\"},{\"source_key\":\"4619e4117e0781b493cf74ce280b9c76344c898dc035d720e2a1b83cbc382a86\",\"start_ms\":1798200865770,\"end_ms\":1798200927534,\"method\":\"native_interval\"}],\"missing\":[{\"source_key\":\"339a7cee11f0d8e4236edcbf67e404186915963d5f1a1006de31033f3a861bff\",\"reason\":\"missing_boundary\",\"start_ms\":1798201348229}]}",
         "tlab.token_usage.cache_creation_tokens": "0",
-        "tlab.token_usage.cache_read_tokens": "12602243",
-        "tlab.token_usage.input_tokens": "192767",
-        "tlab.token_usage_hourly": "{\"schema_version\":1,\"revision\":75,\"state\":\"available\",\"buckets\":[[1798196400,138706,18008,4342614,0],[1798200000,54061,17773,8259629,0]]}"
+        "tlab.token_usage.input_tokens": "192950",
+        "tlab.token_usage_hourly": "{\"schema_version\":1,\"revision\":76,\"state\":\"available\",\"buckets\":[[1798196400,138706,18008,4342614,0],[1798200000,54244,17959,8445386,0]]}",
+        "tlab.token_usage.output_tokens": "35967",
+        "tlab.token_usage.cache_read_tokens": "12788000",
+        "tlab.session_started_at": "2026-12-25T11:40:17Z"
       }
     }
   },
