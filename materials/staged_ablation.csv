@@ -1,0 +1,11 @@
+stage,configuration,id,success_pct,if_pct,time_s
+Baseline,Direct task fine-tuning,A0,40,42,24.0
+Stage I,Motion alignment,A1,55,59,20.5
+Stage II,Target-region attention loss,,64,79,20.4
+Stage II,DA3 depth features,,66,80,20.4
+Stage II,Optional validity masks,,70,85,20.0
+Stage II,Extra kinematic inputs,,71,86,19.5
+Stage II,Jacobian loss,A2,72,90,19.0
+Stage III,Observation-aligned RTC & Recovery,,78,94,13.3
+Stage III,DAgger updates,G0,96,99,13.6
+Stage III,RLT grasp expert,A3,98,99,12.6
