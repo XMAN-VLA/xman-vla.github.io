@@ -1,0 +1,138 @@
+README.md
+  s_0c019e7a5d82d9::t_f04155c7f4e74e 5,7,26-30
+app.js
+  s_0c019e7a5d82d9::t_b7e0e4152789e4 273-277
+index.html
+  s_0c019e7a5d82d9::t_2e70ac7723aeb8 76-82,155,157,797,799-800
+materials/content.js
+  s_0c019e7a5d82d9::t_3ce25b12d1f5dc 13,74,393
+styles.css
+  s_0c019e7a5d82d9::t_de753f9a6ba9e0 211-215,1323-1324,1327-1330,2559-2560
+---
+{
+  "schema_version": "authorship/3.1.0",
+  "tlab_version": "1.2.1",
+  "base_commit_sha": "fb1d0fd83991ef43a846a5423a2e853fda9ca0ff",
+  "prompts": {},
+  "sessions": {
+    "s_0c019e7a5d82d9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ace3-7e4f-7422-8f1f-966b3b8d1d49",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhangguodong <zhangguodong@agibot.com>",
+      "custom_attributes": {
+        "tlab.token_usage.cache_creation_tokens": "0",
+        "tlab.session_started_at": "2026-12-25T11:08:40Z",
+        "tlab.token_usage.output_tokens": "55579",
+        "tlab.agent_runtime": "{\"schema_version\":1,\"revision\":20,\"state\":\"partial\",\"reason\":\"missing_runtime\",\"runtime\":[{\"source_key\":\"9b5d986c68f55b6b9e3115d24e7d9906295bf868fa2548b07aa090438d1d5bea\",\"start_ms\":1798196920165,\"end_ms\":1798197239190,\"method\":\"native_interval\"},{\"source_key\":\"3d6d09c55fd8ff1205a4ee671bd7d1a02890ce5b94fbfeb492360734e58ba126\",\"start_ms\":1798199117399,\"end_ms\":1798199235909,\"method\":\"native_interval\"},{\"source_key\":\"3463e6b78d65d68854c7c9301bd327fa10993f082d8b96b37b169dec5b6dfe59\",\"start_ms\":1798200047147,\"end_ms\":1798200427172,\"method\":\"native_interval\"},{\"source_key\":\"201a8dc3113c8f663ddce8b64949dbb06daf6fc077b0d0f2844ff70fbd6fd533\",\"start_ms\":1798200445593,\"end_ms\":1798200782081,\"method\":\"native_interval\"},{\"source_key\":\"615e62416ecac861536c8c413ba99e6164ba52cf1a8142dacc5b210020b47387\",\"start_ms\":1798201653396,\"end_ms\":1798202123915,\"method\":\"native_interval\"},{\"source_key\":\"37cfb61bb07c8fea4de1595768ca706e303b410d36eccdf6a66c20fba5c7c0cd\",\"start_ms\":1798426605636,\"end_ms\":1798426635750,\"method\":\"native_interval\"},{\"source_key\":\"af6e3a8863096a52eebb1708f619d526d67b23dcffec7254ceb19eb9ff402197\",\"start_ms\":1798426682446,\"end_ms\":1798426690318,\"method\":\"native_interval\"},{\"source_key\":\"ac3beeeeac0547be10bb2105f97cdea723264a0066f25300e3fdcd40934ded2b\",\"start_ms\":1798426942851,\"end_ms\":1798426955250,\"method\":\"native_interval\"},{\"source_key\":\"fab08c9429a539e588a0206e32b239489e0bb5fe7fa368475e56f343303c4793\",\"start_ms\":1798439602574,\"end_ms\":1798439726605,\"method\":\"native_interval\"},{\"source_key\":\"92e289988fb39a4eaa2f3532944bc76b3708ec532163369b92f359aced2be0f8\",\"start_ms\":1798439846440,\"end_ms\":1798439936586,\"method\":\"native_interval\"}],\"missing\":[{\"source_key\":\"9f2a0b6dfc77930fac05a5c7ef0ab8d1c2ad9830ec317ce205ab027f720e07f2\",\"reason\":\"missing_boundary\",\"start_ms\":1798685112829}]}",
+        "tlab.token_usage.cache_read_tokens": "15754048",
+        "tlab.token_usage.input_tokens": "894438",
+        "tlab.token_usage_hourly": "{\"schema_version\":1,\"revision\":103,\"state\":\"available\",\"buckets\":[[1798196400,179502,13122,2129087,0],[1798200000,139474,26297,9639692,0],[1798423200,231141,1025,684624,0],[1798426800,586,486,231129,0],[1798437600,272671,5812,2216489,0],[1798682400,71064,8837,853027,0]]}"
+      }
+    }
+  },
+  "changes": [
+    {
+      "old_path": "README.md",
+      "new_path": "README.md",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_0c019e7a5d82d9",
+            "lines": 7
+          }
+        ]
+      },
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_0c019e7a5d82d9",
+            "lines": 3
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "app.js",
+      "new_path": "app.js",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_0c019e7a5d82d9",
+            "lines": 5
+          }
+        ]
+      },
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_0c019e7a5d82d9",
+            "lines": 1
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "index.html",
+      "new_path": "index.html",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_0c019e7a5d82d9",
+            "lines": 12
+          }
+        ]
+      },
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_0c019e7a5d82d9",
+            "lines": 6
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "materials/content.js",
+      "new_path": "materials/content.js",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_0c019e7a5d82d9",
+            "lines": 3
+          }
+        ]
+      },
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_0c019e7a5d82d9",
+            "lines": 4
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "styles.css",
+      "new_path": "styles.css",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_0c019e7a5d82d9",
+            "lines": 13
+          }
+        ]
+      },
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_0c019e7a5d82d9",
+            "lines": 3
+          }
+        ]
+      }
+    }
+  ]
+}
