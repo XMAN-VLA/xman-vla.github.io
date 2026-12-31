@@ -270,7 +270,11 @@ const citation = `@misc{zhang2026xmanvla,
   title = {{XMan-VLA}: Training and Execution Recipes for Everyday Humanoid Manipulation},
   author = {${authors.map((a) => a[0]).join(' and ')}},
   year = {2026},
-  note = {Preprint}
+  eprint = {2612.44350},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.RO},
+  doi = {10.48550/arXiv.2612.44350},
+  url = {https://arxiv.org/abs/2612.44350}
 }`;
 $('#citation-text').textContent = citation;
 function picture(src, title) {

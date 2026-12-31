@@ -2,9 +2,9 @@
 
 **Training and Execution Recipes for Everyday Humanoid Manipulation**
 
-AgiBot X-Lab · Preprint · 2026
+AgiBot X-Lab · [arXiv:2612.44350](https://arxiv.org/abs/2612.44350) · 2026
 
-[Project page](https://xman-vla.github.io/) · [Paper (PDF)](https://xman-vla.github.io/assets/paper.pdf) · [Retail demo](https://xman-vla.github.io/#demo) · [Ablation data (CSV)](materials/staged_ablation.csv)
+[Project page](https://xman-vla.github.io/) · [Paper (PDF)](https://arxiv.org/pdf/2612.44350) · [Retail demo](https://xman-vla.github.io/#demo) · [Ablation data (CSV)](materials/staged_ablation.csv)
 
 XMan-VLA adapts pretrained vision-language-action policies to the AgiBot X2 humanoid. The system aligns motion across robots, guides the policy toward the requested product, and uses deployment feedback to improve grasping and recovery.
 
@@ -23,6 +23,10 @@ Guodong Zhang, Fangyu Sun, Ao Shen, Tengyu Hou, Zhongyuan Liu, Zhengyuan Xie, Yi
   title = {{XMan-VLA}: Training and Execution Recipes for Everyday Humanoid Manipulation},
   author = {Guodong Zhang and Fangyu Sun and Ao Shen and Tengyu Hou and Zhongyuan Liu and Zhengyuan Xie and Yilong Chen and Haonan Li and Yeyan Zhang and Siyuan He and Shoujing Zhu and Zhihui Peng and Chengcheng Xu},
   year = {2026},
-  note = {Preprint}
+  eprint = {2612.44350},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.RO},
+  doi = {10.48550/arXiv.2612.44350},
+  url = {https://arxiv.org/abs/2612.44350}
 }
 ```

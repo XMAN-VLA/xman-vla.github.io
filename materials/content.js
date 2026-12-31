@@ -10,7 +10,7 @@ const translations = {
   heroStudy: '训练与执行方案',
   heroDescription:
     'XMan-VLA 通过三阶段方案将预训练 VLA 适配到灵犀 X2，已在中国超过四座城市的零售点投入使用。',
-  readPaper: '阅读论文',
+  readPaper: '在 arXiv 阅读',
   explore: '探索系统',
   team: 'X-Man 团队',
   heroBottom: '以系统视角研究人形机器人操作',
@@ -71,8 +71,7 @@ const translations = {
     'X2 在不同尺寸的冷柜和开放货架上取物。前挡板、分隔板和可用空间决定了夹爪接近、提起和回撤的路径。',
   paperLabel: '论文',
   paperTitle: 'XMan-VLA：面向日常操作的人形机器人训练与执行方案',
-  workingDraft: '预印本 · 2026',
-  downloadPaper: '打开完整论文',
+  downloadPaper: '阅读全文（PDF）',
   citationLabel: '引用 · BibTeX',
   copy: '复制',
   backTop: '返回顶部',
@@ -391,7 +390,7 @@ const authors = [
   ['Haonan Li', '1'],
   ['Yeyan Zhang', '1'],
   ['Siyuan He', '1'],
-  ['Shoujing Zhu', '1,4'],
+  ['Shoujing Zhu', '1'],
   ['Zhihui Peng', '1,†'],
   ['Chengcheng Xu', '1,✉'],
 ];

@@ -208,6 +208,11 @@ input:focus-visible,
   background: var(--line);
   flex-shrink: 0;
 }
+.brand-lab-logo {
+  width: clamp(60px, 8.5vw, 78px);
+  height: auto;
+  flex-shrink: 0;
+}
 .brand-lab-name {
   white-space: nowrap;
   font: 500 25px/1 var(--font);
@@ -1315,8 +1320,13 @@ input:focus-visible,
 .paper-layout > div > p {
   font-size: 13px;
 }
-.paper-layout .text-link {
+.paper-layout .text-link,
+.paper-id {
   color: var(--accent);
+}
+.paper-id:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 .citation {
   background: var(--panel-soft);
@@ -2546,8 +2556,8 @@ dialog:not([open]) {
     print-color-adjust: exact;
     -webkit-print-color-adjust: exact;
   }
-  a[href$='.pdf']:after {
-    content: ' (assets/paper.pdf)';
+  .paper-layout .text-link::after {
+    content: ' (' attr(href) ')';
     font-size: 10px;
   }
   .scene-feature,
